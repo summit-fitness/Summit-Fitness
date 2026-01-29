@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Summit Fitness | Group Strength & Conditioning | Barnstaple</title>
+  <meta name="description" content="Summit Fitness is a group strength and conditioning studio in Pilton, Barnstaple. Structured training, functional strength, and hybrid conditioning." />
+  <style>
+    :root {
+      --bg: #0f172a; /* slate-900 */
+      --card: #111827; /* gray-900 */
+      --text: #e5e7eb; /* gray-200 */
+      --muted: #9ca3af; /* gray-400 */
+      --accent: #22c55e; /* green-500 */
+      --accent-dark: #16a34a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(180deg, #020617 0%, #0f172a 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 4rem 1.5rem 5rem;
+      text-align: center;
+      background: radial-gradient(circle at top, rgba(34,197,94,0.15), transparent 60%);
+    }
+
+    header h1 {
+      font-size: clamp(2.2rem, 6vw, 3.5rem);
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .quote {
+      font-style: italic;
+      color: #d1fae5;
+      margin-top: 1.5rem;
+      font-size: 1rem;
+    }
+
+    section {
+      padding: 3.5rem 1.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-size: clamp(1.6rem, 4vw, 2.3rem);
+      margin-bottom: 1.5rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #020617, #020617) padding-box,
+                  linear-gradient(135deg, rgba(34,197,94,0.4), transparent) border-box;
+      border: 1px solid transparent;
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    ul li {
+      margin-bottom: 0.5rem;
+      position: relative;
+      padding-left: 1.2rem;
+    }
+
+    ul li::before {
+      content: "▲";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 0.7rem;
+      top: 0.35rem;
+    }
+
+    .schedule {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.75rem;
+      border-bottom: 1px solid #1f2933;
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .price {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin: 0.5rem 0;
+      color: #d1fae5;
+    }
+
+    footer {
+      padding: 3rem 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--text);
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 3rem 1.25rem 4rem; }
+      section { padding: 3rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="summit-logo.png" alt="Summit Fitness Logo" style="max-width:180px;margin:0 auto 1.5rem;display:block;" />
+    <h1>Summit Fitness</h1>
+    <p>
+      Group Strength & Conditioning in Pilton, Barnstaple.<br />
+      Structured training. Clear progression. Long-term results.
+    </p>
+    <div class="quote">“The summit is earned step by step — not rushed, not random.”</div>
+    <a href="#contact" style="display:inline-block;margin-top:2rem;padding:0.85rem 1.5rem;border-radius:999px;background:var(--accent);color:#020617;font-weight:600;text-decoration:none;">DM to Get Started</a>
+  </header>
+
+  <section>
+    <h2>Our Training Philosophy</h2>
+    <div class="card">
+      <p>
+        At <strong>Summit Fitness</strong>, all training is delivered in structured <strong>4-week training blocks</strong>. 
+        This approach allows members to build momentum, track progress, and improve consistently — rather than jumping between random or rushed sessions.
+      </p>
+      <p style="margin-top:1rem; color:var(--muted);">
+        Each block has a clear purpose, planned progression, and a strong coaching focus to ensure everyone gets results while training safely and sustainably.
+      </p>
+    </div>
+    <div class="quote">“The climb matters. That’s where strength is built.”</div>
+  </section>
+
+  <section>
+    <h2>Training Styles</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Functional Strength</h3>
+        <p style="margin-top:0.75rem; color:var(--muted);">
+          Full-body strength sessions focused on movement quality, durability, and long-term progress.
+        </p>
+        <ul>
+          <li>Progressive loading</li>
+          <li>High-quality movement</li>
+          <li>Clear coaching cues</li>
+          <li>Repeatable, sustainable strength work</li>
+        </ul>
+        <p style="margin-top:1rem;">
+          The goal isn’t just to lift heavier — it’s to move better, feel stronger, and train with confidence.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Hybrid Conditioning</h3>
+        <p style="margin-top:0.75rem; color:var(--muted);">
+          Conditioning sessions designed to build fitness you can rely on — without burnout.
+        </p>
+        <ul>
+          <li>Sustainable training intensities</li>
+          <li>Breathing control and recovery</li>
+          <li>Structured intervals and repeatable output</li>
+        </ul>
+        <p style="margin-top:1rem;">
+          Improve how you move, breathe, and recover under fatigue — without excessive high-impact cardio.
+        </p>
+      </div>
+
+    </div>
+    <div class="quote">“Strong legs carry you up. Strong lungs keep you there.”</div>
+  </section>
+
+  <section>
+    <h2>Weekly Training Schedule</h2>
+    <div class="card schedule">
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Session</th>
+            <th>Times</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>Functional Strength</td>
+            <td>06:30–07:30<br>09:30–10:30<br>17:45–18:45</td>
+          </tr>
+          <tr>
+            <td>Tuesday</td>
+            <td>Hybrid Conditioning</td>
+            <td>17:45–18:45</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>Functional Strength</td>
+            <td>06:30–07:30<br>09:30–10:30<br>17:45–18:45</td>
+          </tr>
+          <tr>
+            <td>Thursday</td>
+            <td>Hybrid Conditioning</td>
+            <td>17:45–18:45</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>Functional Strength</td>
+            <td>06:30–07:30<br>09:30–10:30</td>
+          </tr>
+          <tr>
+            <td>Saturday</td>
+            <td>Hybrid Conditioning</td>
+            <td>08:30–09:30</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Membership Options</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Summit Monthly Membership</h3>
+        <div class="price">£50</div>
+        <p>Unlimited sessions</p>
+      </div>
+
+      <div class="card">
+        <h3>Block of 20 Sessions</h3>
+        <div class="price">£140</div>
+        <p>Flexible training access</p>
+      </div>
+
+      <div class="card">
+        <h3>Pay As You Go</h3>
+        <div class="price">£8</div>
+        <p>Per session</p>
+      </div>
+
+      <div class="card">
+        <h3>1-to-1 Coaching</h3>
+        <div class="price">£35</div>
+        <p>Personalised training & coaching</p>
+      </div>
+
+    </div>
+    <div class="quote">“The peak feels better when you know you earned it.”</div>
+  </section>
+
+  <footer id="contact">
+    <p><strong>Summit Fitness</strong> · Pilton, Barnstaple</p>
+    <p>Group Strength & Conditioning · Structured Training · Real Progress</p>
+    <p style="margin-top:1rem;">
+      To join Summit Fitness, please <strong>DM first</strong> before signing up.<br>
+      This ensures the training is the right fit and you’re placed in the correct sessions.
+    </p>
+    <p style="margin-top:0.75rem;">
+      <a href="https://www.instagram.com/" style="color:var(--accent);text-decoration:none;font-weight:600;">DM on Instagram</a>
+    </p>
+    <p style="margin-top:1.5rem;font-size:0.8rem;color:var(--muted);">
+      Booking & membership management powered by TeamUp
+    </p>
+  </footer>
+
+</body>
+</html>
